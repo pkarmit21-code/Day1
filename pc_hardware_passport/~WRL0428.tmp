@@ -1,0 +1,5 @@
+Build a folder named 'pc_hardware_passport' on your own PC or laptop and save a spec report in it as 'day1_specs.txt', with each command shown above its output. It must give the CPU model and core count, total RAM, each drive's model and size, the GPU name, and the motherboard maker and model. Hint: On Windows use `Get-CimInstance Win32_Processor`, `Win32_BaseBoard`, `Win32_VideoController` and `Get-PhysicalDisk`; 
+
+
+
+
