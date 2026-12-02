@@ -1,0 +1,23 @@
+1:-Build a folder named 'pc_hardware_passport' on your own PC or laptop and save a spec report in it as 'day1_specs.txt', with each command shown above its output. It must give the CPU model and core count, total RAM, each drive's model and size, the GPU name, and the motherboard maker and model. Hint: On Windows use `Get-CimInstance Win32_Processor`, `Win32_BaseBoard`, `Win32_VideoController` and `Get-PhysicalDisk`; 
+
+
+
+2: Design a diagram named 'file_save_journey.png' for a fictional Ahmedabad CA firm that you name, showing the path of one action, opening a 20 MB Excel file and saving it, through the CPU, RAM, storage drive, motherboard and display. Put the real model names from your 'day1_specs.txt' on the boxes and label every arrow. Constraint: Use a free diagramming tool such as diagrams.net or LibreOffice Draw, and do not reuse a stock PC picture.
+
+
+
+3:- Capture two readings of your own PC, one idle and one under load, saved as 'idle_reading.png' and 'load_reading.png'. Each must show the CPU, Memory, Disk and GPU panels of Task Manager's Performance tab, and the load is 15 browser tabs plus one 1080p video playing. Linux users save `top -bn1 | head -15` and `free -h` output in 'idle_reading.txt' and 'load_reading.txt' instead. Hint: Close other apps first, or the idle reading is not genuine. Constraint: Do not install any stress or benchmark tool
+
+Idle Reading
+
+
+
+
+
+
+Load Reading:-
+
+
+
+
+
